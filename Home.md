@@ -6,3 +6,6 @@
 
 ### これは h3 タグです。
 [Google](https://google.com)
+
+## 診断結果
+[こちら](Results)
